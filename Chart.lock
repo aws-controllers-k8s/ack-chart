@@ -82,7 +82,7 @@ dependencies:
   version: 1.13.0
 - name: elbv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.10.0
+  version: 1.11.0
 - name: emrcontainers-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.10.0
@@ -197,5 +197,5 @@ dependencies:
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.9.0
-digest: sha256:8f417d34930e00628274470d5768e5f38d06be625bf706a5a7c12508c532eef7
-generated: "2026-11-25T19:22:34.668854376Z"
+digest: sha256:efe0e0fb243b8aad8af320ec761506694d6cc9beeeb9f8668a31ed6a0a7a4f08
+generated: "2026-11-30T19:10:15.735889262Z"
