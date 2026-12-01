@@ -31,7 +31,7 @@ dependencies:
   version: 1.7.0
 - name: bedrockagentcorecontrol-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.21.1
+  version: 1.21.2
 - name: cloudfront-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.11.0
@@ -197,5 +197,5 @@ dependencies:
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.9.0
-digest: sha256:bd87dafa21db22fe181e0287ec39fe9d82c4d6fc0dbf0eea099200b8a162c613
-generated: "2026-12-01T02:44:12.80776372Z"
+digest: sha256:4d4563f52c51db9e59a74480794a686c43b3e88cc75465aa327fa777565ab2c2
+generated: "2026-12-01T23:49:09.188816424Z"
