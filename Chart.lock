@@ -196,6 +196,6 @@ dependencies:
   version: 1.9.0
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.9.0
-digest: sha256:6a422c25b037f6285065afa8c52405892b2a71de69b58b27646ae9cd486e669b
-generated: "2026-12-04T00:05:53.247423127Z"
+  version: 1.10.0
+digest: sha256:78c6fa865c3c482a3b67c9f4dce3a07b6b98e6f76bf6df036e5e03cf61e055b5
+generated: "2026-12-07T18:07:21.825933846Z"
