@@ -76,7 +76,7 @@ dependencies:
   version: 1.9.0
 - name: eks-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.28.0
+  version: 1.28.1
 - name: elasticache-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.13.0
@@ -197,5 +197,5 @@ dependencies:
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.10.0
-digest: sha256:6470330471a5d9eb049b3366963164ce9056abeeb80e8d9790846d8d60a98236
-generated: "2026-12-07T19:52:12.862121032Z"
+digest: sha256:05363f310b30af44b021ff5786591f6453fc27b85c86d89eaaed743093d2aaf5
+generated: "2026-12-07T20:51:29.061896688Z"
