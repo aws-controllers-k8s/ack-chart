@@ -2,7 +2,7 @@ apiVersion: v2
 name: ack-chart
 description: A Helm chart containing all ACK charts as sub-charts
 type: application
-version: 46.229.1
+version: 46.229.2
 appVersion: "0.0.0"
 dependencies:
   - name: acm-chart
@@ -167,7 +167,7 @@ dependencies:
     condition: glue.enabled
   - name: iam-chart
     alias: iam
-    version: 1.13.0
+    version: 1.13.1
     repository: oci://public.ecr.aws/aws-controllers-k8s
     condition: iam.enabled
   - name: kafka-chart

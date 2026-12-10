@@ -97,7 +97,7 @@ dependencies:
   version: 1.6.0
 - name: iam-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.13.0
+  version: 1.13.1
 - name: kafka-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.15.0
@@ -197,5 +197,5 @@ dependencies:
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.10.0
-digest: sha256:05363f310b30af44b021ff5786591f6453fc27b85c86d89eaaed743093d2aaf5
-generated: "2026-12-07T20:51:29.061896688Z"
+digest: sha256:6d82c5cd371c9d1d8a618f53c7da48ab99d8dc43d47d28025e9a96dbcd3cfe99
+generated: "2026-12-10T00:42:56.000738628Z"
