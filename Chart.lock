@@ -100,7 +100,7 @@ dependencies:
   version: 1.14.0
 - name: kafka-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.15.0
+  version: 1.16.0
 - name: keyspaces-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.10.0
@@ -197,5 +197,5 @@ dependencies:
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.11.0
-digest: sha256:40956b849b0690efb49b2d6de109843d63cba9e586c40c188bdbc61c6173a96f
-generated: "2026-12-11T00:33:19.254292787Z"
+digest: sha256:5992e4591515f4e2bea52902d3e6be0a6232f9ea9749a6431a5db9e1c01a286f
+generated: "2026-12-11T20:49:07.860737908Z"
