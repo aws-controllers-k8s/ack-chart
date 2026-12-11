@@ -121,7 +121,7 @@ dependencies:
   version: 1.10.0
 - name: mwaa-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.5.0
+  version: 1.6.0
 - name: networkfirewall-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.9.0
@@ -197,5 +197,5 @@ dependencies:
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.11.0
-digest: sha256:19472b3776c95686c0dcd781c28e37a57472cd2bfb165be17c168caf824eef60
-generated: "2026-12-11T00:25:42.755662664Z"
+digest: sha256:40956b849b0690efb49b2d6de109843d63cba9e586c40c188bdbc61c6173a96f
+generated: "2026-12-11T00:33:19.254292787Z"
