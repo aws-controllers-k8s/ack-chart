@@ -61,7 +61,7 @@ dependencies:
   version: 1.17.0
 - name: ec2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.27.1
+  version: 1.27.2
 - name: ecr-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.13.0
@@ -197,5 +197,5 @@ dependencies:
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.11.0
-digest: sha256:b5d72a2d0b31346b872c2c9d7cb2f856dd7bf33cd68821bddcdebcdeabdd9fe6
-generated: "2026-12-12T07:39:53.407094838Z"
+digest: sha256:f52156c07913700fd3ddd28a7a00ce25f419917e46d991a96fd2944dc1a14601
+generated: "2026-12-12T18:56:49.568032757Z"
