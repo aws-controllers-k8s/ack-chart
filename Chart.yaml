@@ -2,7 +2,7 @@ apiVersion: v2
 name: ack-chart
 description: A Helm chart containing all ACK charts as sub-charts
 type: application
-version: 46.234.3
+version: 46.235.0
 appVersion: "0.0.0"
 dependencies:
   - name: acm-chart
@@ -292,7 +292,7 @@ dependencies:
     condition: s3tables.enabled
   - name: s3vectors-chart
     alias: s3vectors
-    version: 1.5.0
+    version: 1.6.0
     repository: oci://public.ecr.aws/aws-controllers-k8s
     condition: s3vectors.enabled
   - name: sagemaker-chart
