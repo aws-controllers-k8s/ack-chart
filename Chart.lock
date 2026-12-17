@@ -61,7 +61,7 @@ dependencies:
   version: 1.17.0
 - name: ec2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.27.3
+  version: 1.28.0
 - name: ecr-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.13.0
@@ -148,7 +148,7 @@ dependencies:
   version: 1.9.0
 - name: rds-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
-  version: 1.16.0
+  version: 1.16.1
 - name: recyclebin-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.9.0
@@ -197,5 +197,5 @@ dependencies:
 - name: wafv2-chart
   repository: oci://public.ecr.aws/aws-controllers-k8s
   version: 1.11.0
-digest: sha256:5ddde93ce033788ac7e463fbb4e1e18ffa665413afc34304346134475b8ddd41
-generated: "2026-12-16T21:07:37.191990522Z"
+digest: sha256:a4d739fcc4360bfd63be0df2959c8bd85d7d63e4d5dd584722a0bd8373df18f8
+generated: "2026-12-17T19:37:42.721535631Z"
